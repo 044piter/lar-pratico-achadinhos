@@ -1,0 +1,15 @@
+{
+  "atualizado_em": "2026-12-22",
+  "produtos": [
+    {
+      "id": "001-cortina-de-pia",
+      "nome": "Cortina de pia em PVC 138x80 — esconde a bagunça e limpa com um pano",
+      "descricao": "Vídeo 001 · 100% PVC, antimofo, fácil de limpar",
+      "emoji": "🌿",
+      "link_afiliado": "https://s.shopee.com.br/8AYcpibFQv",
+      "status": "ativo",
+      "preco": "R$ 16,99",
+      "foto": "foto-001-cortina-de-pia.jpg"
+    }
+  ]
+}
